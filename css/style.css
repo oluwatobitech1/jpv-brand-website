@@ -1545,3 +1545,47 @@ a:focus-visible, button:focus-visible, input:focus-visible{
     padding: calc(260px + 2.2rem) var(--gutter) 3rem;
   }
 }
+
+/* ==========================================================
+   CLEAN WHITE PRODUCT CATALOGUE
+   - every product section and card sits on plain white
+   - each photo is shown whole (never cropped) and centred inside a
+     square white frame, so all cards line up the same
+   ========================================================== */
+.catalog-section,
+.catalog-section.alt{ background: #fff; }
+/* a hairline replaces the old tinted band between categories */
+.catalog-section + .catalog-section{ border-top: 1px solid #eeeee9; }
+
+.product-card{
+  background: #fff;
+  border-color: #ecece6;
+}
+.product-media,
+.product-media.fit-contain{
+  background: #fff;
+  border-bottom: 1px solid #f1f1ec;
+  padding: 7%;
+  box-sizing: border-box;
+}
+.product-media img,
+.product-media.fit-contain img{
+  object-fit: contain;
+  object-position: center;
+  padding: 0;
+  border-radius: 10px;
+}
+/* gentler hover zoom now that the whole photo is visible */
+.product-card:hover .product-media img{ transform: scale(1.03); }
+/* keep the JP mark clear of the product */
+.product-media::after{ right: .5rem; bottom: .5rem; width: 24px; height: 24px; }
+/* titles/descriptions: same height rhythm so rows stay even */
+.product-card h4{ min-height: 2.5em; display: flex; flex-direction: column; justify-content: flex-start; }
+
+/* full-width white bands (no cream edges), content stays centred */
+body:has(.catalog-section){ background: #fff; }
+.catalog-section{ max-width: none; }
+.catalog-section > *{ max-width: var(--maxw-content); margin-left: auto; margin-right: auto; }
+.catalog-section > .section-head{ max-width: 720px; }
+.catalog-section > .products-grid{ max-width: var(--maxw-content); }
+.category-nav{ background: #fff; }
