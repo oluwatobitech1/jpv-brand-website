@@ -1589,3 +1589,40 @@ body:has(.catalog-section){ background: #fff; }
 .catalog-section > .section-head{ max-width: 720px; }
 .catalog-section > .products-grid{ max-width: var(--maxw-content); }
 .category-nav{ background: #fff; }
+
+/* ==========================================================
+   HERO v3 — manufacturing / procurement positioning
+   Tighter top spacing, 3-button row, image-led background
+   ========================================================== */
+.hero{ min-height: min(70vh, 620px); padding: 2.75rem 0 3.5rem; }
+.hero-pill{ margin-bottom: 1.2rem; }
+.hero h1{ font-size: clamp(2.3rem, 4.6vw, 3.8rem); margin-bottom: .45em; }
+.hero h1 .line:last-child{ color: #e3bd6a; }
+.hero-lead{ max-width: 60ch; }
+.hero-actions{ gap: .85rem; margin-top: 1.6rem; }
+.hero .btn-quote{ border-color: rgba(227,189,106,.75); color: #f3dfaa; background: rgba(11,11,12,.5); }
+.hero .btn-quote:hover{ border-color: var(--yellow); background: rgba(205,166,88,.16); color: #fff; }
+.hero-scrim{
+  background:
+    linear-gradient(90deg, rgba(11,11,12,.9) 0%, rgba(11,11,12,.7) 46%, rgba(11,11,12,.32) 100%),
+    linear-gradient(0deg, rgba(11,11,12,.6) 0%, rgba(11,11,12,0) 45%);
+}
+@media (max-width: 759px){
+  .hero{ min-height: auto; padding: 2rem 0 2.75rem; }
+  .hero-scrim{ background: linear-gradient(180deg, rgba(11,11,12,.8) 0%, rgba(11,11,12,.78) 100%); }
+}
+.hero-scrim{ z-index: 3; }              /* sit above the active slide image so the text stays readable */
+.hero-copy{ max-width: 800px; }
+.hero-actions .btn{ padding: .85em 1.3em; font-size: .9rem; white-space: nowrap; }
+@media (min-width: 760px) and (max-width: 1100px){
+  .hero-copy{ max-width: calc(100% - var(--float-size) - 3rem); }
+  .hero-actions .btn{ white-space: normal; }
+}
+@media (max-width: 759px){ .hero-actions .btn{ white-space: normal; } }
+@media (min-width: 760px){
+  .hero-scrim{
+    background:
+      linear-gradient(90deg, rgba(11,11,12,.88) 0%, rgba(11,11,12,.62) 45%, rgba(11,11,12,.12) 100%),
+      linear-gradient(0deg, rgba(11,11,12,.5) 0%, rgba(11,11,12,0) 40%);
+  }
+}
