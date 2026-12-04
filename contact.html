@@ -238,5 +238,16 @@
 <script src="js/script.js"></script>
 <script src="js/animations.js"></script>
 <script src="js/chat-widget.js"></script>
+<script>
+// Prefill when arriving from the homepage "Request a Wholesale Quote" button
+(function(){
+  try{
+    if(new URLSearchParams(location.search).get('subject')!=='wholesale-quote') return;
+    var f=document.getElementById('contactForm'), m=document.getElementById('cMessage');
+    if(f) f.action='mailto:contact@jpvbrand.com?subject=Wholesale%20Quote%20Request';
+    if(m && !m.value) m.value='Wholesale quote request\n\nProducts / categories:\nQuantity:\nDestination country:\nPreferred delivery timeline:';
+  }catch(e){}
+})();
+</script>
 </body>
 </html>
