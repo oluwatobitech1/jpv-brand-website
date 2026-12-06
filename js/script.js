@@ -16,68 +16,48 @@ document.addEventListener('touchstart', function () {}, { passive: true });
 // server needed. Add a new {title, url, keywords, meta} entry here
 // whenever you add a new page or section you want searchable.
 const searchIndex = [
-  // Home
-  { title: "About JPV Brand: The JPV Story", url: "index.html#about", meta: "Home / About", keywords: "about story founders 2000 mission vision uae china africa grow your vision" },
-  { title: "Construction Management", url: "index.html#services", meta: "Home / Services", keywords: "construction management build development nigeria west africa jp views suites free estimate" },
-  { title: "Property Management & Coordination", url: "index.html#services", meta: "Home / Services", keywords: "property management coordination developer customer satisfaction" },
-  { title: "Investment Management", url: "index.html#services", meta: "Home / Services", keywords: "investment management consultation clients complex projects book a consultation" },
-  { title: "Recent Projects", url: "index.html#projects", meta: "Home / Projects", keywords: "projects jp estate 6 bedroom 8 bedroom palms court auto spare parts sangotedo lagos" },
-  { title: "Our Brands", url: "index.html#brands", meta: "Home / Our Brands", keywords: "brands jp views suites jpv auto spare parts trading jp estate jplux-uk" },
-  { title: "Feedback", url: "index.html#feedback", meta: "Home / Feedback", keywords: "feedback tell us what did you think first name last name" },
-  { title: "Subscribe & Get in Touch", url: "index.html#contact", meta: "Home / Contact", keywords: "subscribe email newsletter get in touch contact social media join" },
-
-  // Exports
-  { title: "Export Services Overview", url: "exports.html", meta: "Exports", keywords: "export services jpv auto spare parts trading llc uae china africa dubai" },
-  { title: "Heavy Construction Machinery Exports", url: "exports.html#categories", meta: "Exports / Categories", keywords: "excavators loaders bulldozers cranes road construction machines heavy machinery" },
-  { title: "Building Materials Exports", url: "exports.html#categories", meta: "Exports / Categories", keywords: "cement steel roofing sheets tiles doors sanitary wares building materials" },
-  { title: "Auto Spare Parts Exports", url: "exports.html#categories", meta: "Exports / Categories", keywords: "auto spare parts cars trucks heavy equipment genuine speed reliability" },
-  { title: "Why Choose JPV", url: "exports.html#why-choose", meta: "Exports", keywords: "licensed trusted uae exporter quality assurance competitive pricing shipping" },
-  { title: "Request an Export Quote", url: "exports.html#get-in-touch", meta: "Exports / Contact", keywords: "request quote export contact dubai head office phone email" },
-
-  // Middle East
-  { title: "Ovilio Warehouse (Dubai)", url: "middle-east.html#ovilio-warehouse", meta: "Middle East Projects", keywords: "ovilio warehouse commercial offices north tower dubai project cost management" },
-  { title: "PCI Gym (Dubai)", url: "middle-east.html#pci-gym", meta: "Middle East Projects", keywords: "pci gym redesign design district dubai" },
-  { title: "Khaleej Travel (Dubai)", url: "middle-east.html#khaleej-travel", meta: "Middle East Projects", keywords: "khaleej travel bur dubai commercial offices evaluation construction" },
-  { title: "KCA Al-Neeb (Dubai)", url: "middle-east.html#kca-al-neeb", meta: "Middle East Projects", keywords: "kca al neeb business bay commercial offices" },
-  { title: "Siteway Core (Dubai)", url: "middle-east.html#siteway-core", meta: "Middle East Projects", keywords: "siteway core innovation hub design construction" },
-  { title: "DCI Interiors (Dubai)", url: "middle-east.html#dci-interiors", meta: "Middle East Projects", keywords: "dci interiors restaurant redesign jbr beach" },
-  { title: "JPV Brand Project Management (est. 2021)", url: "middle-east.html#grow-your-vision", meta: "Middle East", keywords: "jpv brand project management uae 2021 cost management consultancy grow your vision" },
-
-  // Africa
-  { title: "JP Estate (Sangotedo, Lagos)", url: "africa.html#jp-estate", meta: "Africa Projects", keywords: "jp estate sangotedo lagos completed march 2024 football pitch basketball court gym" },
-  { title: "Palms Court Estate (Ajah, Lagos)", url: "africa.html#palms-court", meta: "Africa Projects", keywords: "palms court estate ajah lagos swimming pool tennis court q4 2026" },
-  { title: "6 Bedroom Detached House (Sangotedo)", url: "africa.html#six-bedroom", meta: "Africa Projects", keywords: "6 bedroom detached house sangotedo lagos almost there" },
-  { title: "8 Bedroom Detached House (Alatushe)", url: "africa.html#eight-bedroom", meta: "Africa Projects", keywords: "8 bedroom detached house alatushe lagos ongoing 2026" },
-  { title: "Auto Spare Parts & Truck Shipments", url: "africa.html#auto-spare-parts", meta: "Africa Projects", keywords: "auto spare parts truck shipments excavators compactors cranes dump trucks tractors grader" },
-
-  // Europe
-  { title: "Europe: Coming Soon", url: "europe.html", meta: "Europe", keywords: "europe coming soon notify me launch sign up" },
-
-  // Contact
-  { title: "Send Us a Message", url: "contact.html#message-form", meta: "Contact", keywords: "contact form send message first name last name email" },
-  { title: "Office Address & Hours", url: "contact.html#details", meta: "Contact", keywords: "address business bay dubai office hours phone email iris bay tower" },
-  { title: "Map & Location", url: "contact.html#map", meta: "Contact", keywords: "map location directions dubai business bay" },
-
-  // Products
-  { title: "Security Cameras", url: "products.html#security-cameras", meta: "Products", keywords: "security cameras indoor camera solar camera v720 eseecloud" },
-  { title: "Plumbing & Sanitary", url: "products.html#plumbing-sanitary", meta: "Products", keywords: "plumbing sanitary sink tissue holder shower kitchen faucet chrome" },
-  { title: "Power, Charging & Accessories", url: "products.html#power-charging", meta: "Products", keywords: "power bank torch adaptor plug extension cable charging solar" },
-  { title: "Track & Ring Lights", url: "products.html#track-ring-lights", meta: "Products", keywords: "track light rail ring light tripod" },
-  { title: "Indoor Lighting", url: "products.html#indoor-lighting", meta: "Products", keywords: "spot light panel light indoor lighting" },
-  { title: "Electrical Accessories", url: "products.html#electrical-accessories", meta: "Products", keywords: "switches sockets tv socket 25a 45a electrical accessories" },
-  { title: "Solar & Outdoor Lighting", url: "products.html#solar-outdoor", meta: "Products", keywords: "solar outdoor lighting coming soon" },
-
-  // JPLUX UK
-  { title: "JPLUX UK Premium Audio Products", url: "jplux-uk.html#what-we-offer", meta: "JPLUX UK", keywords: "jplux headphones wireless bluetooth audio premium" },
-  { title: "JPLUX UK Fast Charging & Power Accessories", url: "jplux-uk.html#what-we-offer", meta: "JPLUX UK", keywords: "jplux fast charging type-c cable power accessories 6a" },
-  { title: "JPLUX UK Mobile & Smart Accessories", url: "jplux-uk.html#what-we-offer", meta: "JPLUX UK", keywords: "jplux mobile smart accessories connectors universal compatibility" },
-  { title: "Why Choose JPLUX UK", url: "jplux-uk.html#why-choose", meta: "JPLUX UK", keywords: "jplux why choose premium build quality luxury design" },
-  { title: "JPLUX UK Philosophy", url: "jplux-uk.html#philosophy", meta: "JPLUX UK", keywords: "jplux philosophy built for global markets power you can trust" },
-
-  // Blog
-  { title: "Blog", url: "blog.html", meta: "Blog", keywords: "blog news articles updates insights" },
-  { title: "Inside Palms Court Estate: Our Latest Build in Ajah, Lagos", url: "blog-palms-court-estate.html", meta: "Blog", keywords: "palms court estate ajah lagos swimming pool tennis court amenities q4 2026 blog article" },
-  { title: "What to Expect When Importing Machinery from the UAE", url: "blog-machinery-import-guide.html", meta: "Blog", keywords: "importing machinery uae shipping documentation timeline export guide blog article" },
+  {"title": "Home", "url": "index.html", "meta": "Home", "keywords": "jpv brand manufacturing excellence global reach wholesale procurement property development"},
+  {"title": "Our Story", "url": "index.html#about", "meta": "About Us", "keywords": "about us our story established 2000 property development construction heritage"},
+  {"title": "Our Business Divisions", "url": "index.html#divisions", "meta": "Home / Divisions", "keywords": "business divisions manufacturing wholesale distribution global procurement oem private labelling international trade logistics property"},
+  {"title": "Explore Our Product Range", "url": "products.html", "meta": "Products", "keywords": "products wholesale supply distribution range catalogue quote"},
+  {"title": "Manufacturing", "url": "manufacturing.html", "meta": "Manufacturing", "keywords": "manufacturing product development quality packaging production wholesalers distributors retailers"},
+  {"title": "OEM & Private Labelling", "url": "manufacturing.html#oem", "meta": "Manufacturing", "keywords": "oem private label custom branded packaging"},
+  {"title": "Global Procurement & International Trade", "url": "global-procurement.html", "meta": "Global Procurement", "keywords": "procurement sourcing supplier coordination quality control bulk purchasing international shipping"},
+  {"title": "Machinery & Spare Parts", "url": "global-procurement.html#categories", "meta": "Global Procurement", "keywords": "heavy machinery excavators loaders cranes spare parts building materials auto parts uae china africa"},
+  {"title": "Machinery & Truck Shipments", "url": "global-procurement.html#machinery-shipments", "meta": "Global Procurement", "keywords": "truck shipments dump trucks tractors graders compactors export dubai"},
+  {"title": "International Shipping & Logistics", "url": "global-procurement.html#logistics", "meta": "Global Procurement", "keywords": "shipping logistics export coordination containers"},
+  {"title": "Property Development", "url": "property-development.html", "meta": "Property Development", "keywords": "property development residential commercial portfolio construction"},
+  {"title": "Property Development: Africa projects", "url": "property-development.html#africa", "meta": "Property Development / Africa", "keywords": "africa lagos nigeria projects jp estate palms court"},
+  {"title": "Property Development: Middle East projects", "url": "property-development.html#middle-east", "meta": "Property Development / Middle East", "keywords": "middle east dubai uae projects fit-out commercial offices"},
+  {"title": "JP Estate (Sangotedo, Lagos)", "url": "property-development.html#jp-estate", "meta": "Africa Projects", "keywords": "jp estate sangotedo lagos completed march 2024 football pitch basketball court gym"},
+  {"title": "Palms Court Estate (Ajah, Lagos)", "url": "property-development.html#palms-court", "meta": "Africa Projects", "keywords": "palms court estate ajah lagos swimming pool tennis court q4 2026"},
+  {"title": "6 Bedroom Detached House (Sangotedo)", "url": "property-development.html#six-bedroom", "meta": "Africa Projects", "keywords": "6 bedroom detached house sangotedo lagos almost there"},
+  {"title": "8 Bedroom Detached House (Alatushe)", "url": "property-development.html#eight-bedroom", "meta": "Africa Projects", "keywords": "8 bedroom detached house alatushe lagos under construction 2026"},
+  {"title": "Ovilio Warehouse (Dubai)", "url": "property-development.html#ovilio-warehouse", "meta": "Middle East Projects", "keywords": "ovilio warehouse commercial offices north tower dubai project cost management"},
+  {"title": "PCI Gym (Dubai)", "url": "property-development.html#pci-gym", "meta": "Middle East Projects", "keywords": "pci gym redesign design district dubai"},
+  {"title": "Khaleej Travel (Dubai)", "url": "property-development.html#khaleej-travel", "meta": "Middle East Projects", "keywords": "khaleej travel bur dubai commercial offices"},
+  {"title": "KCA Al-Neeb (Dubai)", "url": "property-development.html#kca-al-neeb", "meta": "Middle East Projects", "keywords": "kca al neeb business bay commercial offices"},
+  {"title": "Siteway Core (Dubai)", "url": "property-development.html#siteway-core", "meta": "Middle East Projects", "keywords": "siteway core innovation hub design construction"},
+  {"title": "DCI Interiors (Dubai)", "url": "property-development.html#dci-interiors", "meta": "Middle East Projects", "keywords": "dci interiors restaurant redesign jbr beach"},
+  {"title": "Our Brands & Businesses", "url": "our-brands.html", "meta": "Our Brands", "keywords": "brands jpv brand jplux uk jpv auto spare parts trading jp views suites jp estate"},
+  {"title": "JPLUX UK", "url": "jplux-uk.html", "meta": "JPLUX UK", "keywords": "jplux uk quality products residential commercial everyday distributor"},
+  {"title": "Become a Distributor", "url": "contact.html?enquiry=distribution#message-form", "meta": "Contact", "keywords": "distributor distribution opportunities jplux"},
+  {"title": "Request a Quote", "url": "contact.html?enquiry=wholesale#message-form", "meta": "Contact", "keywords": "quote wholesale request pricing bulk"},
+  {"title": "Partner With Us", "url": "contact.html#message-form", "meta": "Contact", "keywords": "contact enquiry partner whatsapp email form"},
+  {"title": "Offices & Contact Details", "url": "contact.html#details", "meta": "Contact", "keywords": "address business bay dubai office hours phone email iris bay tower whatsapp lagos"},
+  {"title": "Map & Location", "url": "contact.html#map", "meta": "Contact", "keywords": "map location directions dubai business bay"},
+  {"title": "Kitchen Sinks & Sanitary Ware", "url": "products.html#kitchen-sinks-sanitary", "meta": "Products", "keywords": "sink tissue holder shower set mixer sanitary bathroom"},
+  {"title": "Fans & Cooling Solutions", "url": "products.html#fans-cooling", "meta": "Products", "keywords": "fans cooling air"},
+  {"title": "Water Pumps", "url": "products.html#water-pumps", "meta": "Products", "keywords": "water pump pumps"},
+  {"title": "Solar & Renewable Energy", "url": "products.html#solar-renewable", "meta": "Products", "keywords": "solar street light torch power bank renewable"},
+  {"title": "Lighting & Electrical", "url": "products.html#lighting-electrical", "meta": "Products", "keywords": "track light rail ring light spot panel switch socket tv socket extension cable electrical"},
+  {"title": "Electronics & Accessories", "url": "products.html#electronics-accessories", "meta": "Products", "keywords": "keychain torch multi-function torch adaptor plug accessories"},
+  {"title": "Security & Surveillance", "url": "products.html#security-surveillance", "meta": "Products", "keywords": "security cameras indoor camera solar camera cctv"},
+  {"title": "Plumbing & Building Supplies", "url": "products.html#plumbing-building", "meta": "Products", "keywords": "kitchen faucet tap plumbing building supplies"},
+  {"title": "Blog", "url": "blog.html", "meta": "Blog", "keywords": "blog news articles updates insights"},
+  {"title": "Inside Palms Court Estate: Our Latest Build in Ajah, Lagos", "url": "blog-palms-court-estate.html", "meta": "Blog", "keywords": "palms court estate ajah lagos"},
+  {"title": "What to Expect When Importing Machinery from the UAE", "url": "blog-machinery-import-guide.html", "meta": "Blog", "keywords": "importing machinery uae shipping documentation"},
+  {"title": "How Our Bulk Order Request Tool Actually Works", "url": "blog-bulk-order-tool.html", "meta": "Blog", "keywords": "bulk order tool"}
 ];
 
 const searchToggle = document.getElementById('searchToggle');
