@@ -1,4 +1,10 @@
 {
   "cleanUrls": true,
-  "trailingSlash": false
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/exports", "destination": "/global-procurement", "permanent": true },
+    { "source": "/africa", "destination": "/property-development#africa", "permanent": true },
+    { "source": "/middle-east", "destination": "/property-development#middle-east", "permanent": true },
+    { "source": "/europe", "destination": "/property-development", "permanent": false }
+  ]
 }

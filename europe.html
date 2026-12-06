@@ -1,7 +1,9 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<!-- Europe page is temporarily hidden: not linked from the site, excluded from search, and redirected in vercel.json. To restore it, remove the redirect and add the links back. -->
 <meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" type="image/png" href="assets/images/jpv-logo-icon.png">
 <link rel="apple-touch-icon" href="assets/images/jpv-logo-icon.png">
@@ -31,17 +33,15 @@
       <span class="logo-word">JPV<em>Brand</em></span>
     </a>
 
-    <nav class="main-nav" id="mainNav">
-      <a href="index.html#about">About</a>
-      <a href="index.html#services">Services</a>
-      <a href="exports.html">Exports</a>
-      <a href="middle-east.html">Middle East</a>
-      <a href="africa.html">Africa</a>
-      <a href="europe.html" class="active">Europe</a>
+    <nav class="main-nav" id="mainNav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="index.html#about">About Us</a>
+      <a href="manufacturing.html">Manufacturing</a>
       <a href="products.html">Products</a>
-      <a href="jplux-uk.html">JPLUX UK</a>
-      <a href="blog.html">Blog</a>
-      <a href="contact.html" class="nav-cta">Contact</a>
+      <a href="global-procurement.html">Global Procurement</a>
+      <a href="property-development.html">Property Development</a>
+      <a href="our-brands.html">Our Brands</a>
+      <a class="nav-cta" href="contact.html">Contact Us</a>
     </nav>
 
     <button class="search-toggle" id="searchToggle" aria-label="Search the site" aria-expanded="false">
@@ -95,6 +95,7 @@
             <img class="logo-mark" src="assets/images/jpv-logo-mark-light.png" alt="JPV Brand logo mark" width="30" height="30">
             <span class="logo-word">JPV<em>Brand</em></span>
           </a>
+      <p class="footer-tag">JPV Brand is a diversified international business specialising in manufacturing, wholesale supply, global procurement and property development.</p>
       </div>
       <div class="footer-right">
         <p class="footer-contact"><a href="mailto:contact@jpvbrand.com">contact@jpvbrand.com</a></p>
@@ -117,6 +118,7 @@
     <div class="footer-bottom">
       <p class="footer-copy">© 2026 by JPV Brand. All rights reserved.</p>
       <div class="footer-legal">
+        <a href="blog.html">Blog</a>
         <a href="privacy-policy.html">Privacy Policy</a>
         <a href="terms-conditions.html">Terms &amp; Conditions</a>
       </div>
@@ -145,9 +147,9 @@
       </div>
 
       <div class="chat-quick-options" id="chatQuickOptions">
-        <button type="button" class="chat-option" data-prompt="Hi, I'd like an export quote for: ">&#128666; Get an export quote</button>
+        <button type="button" class="chat-option" data-prompt="Hi, I'd like a quote for: ">&#128666; Request a quote</button>
         <button type="button" class="chat-option" data-prompt="Hi, I'm interested in JPLUX UK products: ">&#128230; JPLUX UK products</button>
-        <button type="button" class="chat-option" data-prompt="Hi, I have a question about a current project: ">&#127968; Ask about a project</button>
+        <button type="button" class="chat-option" data-prompt="Hi, I have a question about a current project: ">&#127968; Ask about a property project</button>
         <button type="button" class="chat-option" data-prompt="Hi, ">&#128172; Something else</button>
       </div>
     </div>
@@ -166,6 +168,9 @@
     <svg class="chat-icon-open" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M4 4h16v12H8l-4 4V4Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
     <svg class="chat-icon-close" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><line x1="5" y1="5" x2="19" y2="19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><line x1="19" y1="5" x2="5" y2="19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
   </button>
+  <a class="chat-whatsapp" href="https://wa.me/447961242204?text=Hello%20JPV%20Brand%2C%20I%27d%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp" title="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" fill="currentColor"><path d="M12 2.5a9.5 9.5 0 0 0-8.1 14.4L2.5 21.5l4.7-1.2A9.500 9.500 0 1 0 12 2.500Zm0 1.800a7.700 7.700 0 1 1-3.900 14.300l-.3-.2-2.700.7.7-2.600-.2-.3A7.700 7.700 0 0 1 12 4.300Zm-3 3.500c-.3 0-.6.200-.8.500-.3.400-.9 1.100-.9 2.400s1 2.600 1.100 2.800c.1.200 1.900 3 4.700 4.100 2.300.9 2.800.7 3.300.7.500-.1 1.600-.7 1.800-1.300.2-.6.2-1.200.2-1.300-.1-.1-.2-.2-.5-.3l-1.700-.8c-.2-.1-.4-.1-.6.100l-.7.900c-.1.200-.3.200-.5.100-.9-.4-2.300-1.200-3.200-2.800-.1-.2 0-.3.100-.5l.5-.6.300-.5v-.5l-.8-1.900c-.2-.5-.4-.4-.6-.4Z"/></svg>
+  </a>
 </div>
 
 
