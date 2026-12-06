@@ -1,7 +1,7 @@
 /* ==========================================================
-   JPLUX UK — premium sub-brand overrides
+   JPLUX UK - premium sub-brand overrides
    A distinct, quieter luxury register: gold on black, serif display,
-   generous whitespace — set apart from the parent brand's industrial
+   generous whitespace - set apart from the parent brand's industrial
    yellow/black system used elsewhere on the site.
    ========================================================== */
 :root{
@@ -98,7 +98,7 @@ body.jplux{ background: var(--jplux-black); color: var(--jplux-grey); }
   color: var(--white); font-size: 1.02rem;
 }
 .jplux-checklist li::before{
-  content:"✓"; position:absolute; left:0; top:0;
+  content:""; position:absolute; left:0; top:.6em; width:.5em; height:.5em; border-radius:50%; background:currentColor;
   color: var(--jplux-gold); font-weight:700;
 }
 .jplux-lead{ margin-top: 2rem; color: var(--jplux-grey); max-width: 60ch; }
