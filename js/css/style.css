@@ -1,5 +1,5 @@
 /* ==========================================================
-   JPV BRAND — design tokens
+   JPV BRAND - design tokens
    ========================================================== */
 :root{
   --black: #0b0b0c;
@@ -443,7 +443,7 @@ a:focus-visible, button:focus-visible, input:focus-visible{
   width:8px; height:8px; background: var(--yellow);
 }
 
-/* media placeholders — and the frame real photos/video will drop into */
+/* media placeholders - and the frame real photos/video will drop into */
 .media-block{ width:100%; }
 .media-placeholder{
   aspect-ratio: 4/3.2;
@@ -634,7 +634,7 @@ a:focus-visible, button:focus-visible, input:focus-visible{
 }
 
 /* ==========================================================
-   HOME — STATS BAND
+   HOME - STATS BAND
    ========================================================== */
 .stats-band{ background: var(--black); }
 .stats-band-inner{
@@ -659,7 +659,7 @@ a:focus-visible, button:focus-visible, input:focus-visible{
 }
 
 /* ==========================================================
-   HOME — LATEST PROJECT SPOTLIGHT
+   HOME - LATEST PROJECT SPOTLIGHT
    ========================================================== */
 .spotlight-card{
   display: grid;
@@ -733,7 +733,7 @@ a:focus-visible, button:focus-visible, input:focus-visible{
 .catalog-note{ color:#555; max-width: 60ch; }
 
 /* ==========================================================
-   ABOUT — STORY BLOCK
+   ABOUT - STORY BLOCK
    ========================================================== */
 .story-block{ margin-top: 0; }
 .story-block > h2{ font-size: var(--fs-h2); margin-bottom: 2rem; text-align: center; }
@@ -800,7 +800,6 @@ a:focus-visible, button:focus-visible, input:focus-visible{
   gap: 1.6rem;
 }
 .contact-detail{ display:flex; gap: .9rem; align-items:flex-start; }
-.contact-icon{ font-size: 1.4rem; line-height:1; margin-top:.1em; }
 .contact-detail h3{ font-size: var(--fs-h4); margin-bottom:.3em; }
 .contact-detail p{ color:#333; font-size:.92rem; margin:0; }
 
@@ -808,7 +807,7 @@ a:focus-visible, button:focus-visible, input:focus-visible{
 .section-map iframe{ display:block; filter: grayscale(20%); }
 
 /* ==========================================================
-   EUROPE — COMING SOON PAGE
+   EUROPE - COMING SOON PAGE
    ========================================================== */
 .coming-soon{ position:relative; background: var(--black); color: var(--white); }
 .coming-soon-media{ position:relative; }
@@ -860,7 +859,7 @@ a:focus-visible, button:focus-visible, input:focus-visible{
 .page-hero .kicker{ justify-content:center; display:flex; }
 
 /* ==========================================================
-   CHECKLIST (yellow check — exports / middle-east / africa pages)
+   CHECKLIST (yellow check - exports / middle-east / africa pages)
    ========================================================== */
 .checklist{ columns: 2; column-gap: 2.5rem; max-width: 720px; }
 .checklist li{
@@ -869,7 +868,7 @@ a:focus-visible, button:focus-visible, input:focus-visible{
   font-size: 1.02rem; color:#333;
 }
 .checklist li::before{
-  content:"✓"; position:absolute; left:0; top:0;
+  content:""; position:absolute; left:0; top:.6em; width:.5em; height:.5em; border-radius:50%; background:currentColor;
   color: var(--yellow-deep); font-weight:700;
 }
 .section-dark .checklist li{ color: var(--white); }
@@ -1193,7 +1192,7 @@ a:focus-visible, button:focus-visible, input:focus-visible{
 
 
 /* ==========================================================
-   LIGHT HEADER — white bar so the logo shows in full colour
+   LIGHT HEADER - white bar so the logo shows in full colour
    ========================================================== */
 .site-header{ background: rgba(255,255,255,.97); border-bottom: 1px solid #e6e6e1; }
 .site-header .logo{ color: var(--black); gap: .7rem; }
@@ -1234,7 +1233,7 @@ a:focus-visible, button:focus-visible, input:focus-visible{
 
 
 /* ==========================================================
-   HERO — slowly floating logo (right-hand side)
+   HERO - slowly floating logo (right-hand side)
    ========================================================== */
 .hero{ --float-size: clamp(100px, 10.5vw, 150px); }
 .hero-content{ position: relative; }

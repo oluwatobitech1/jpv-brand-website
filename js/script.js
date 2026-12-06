@@ -12,7 +12,7 @@ document.addEventListener('touchstart', function () {}, { passive: true });
 // SITE SEARCH
 // ==========================================================
 // A small hand-built index of every major section across all 8 pages.
-// Purely client-side (substring match against title/keywords) — no
+// Purely client-side (substring match against title/keywords) - no
 // server needed. Add a new {title, url, keywords, meta} entry here
 // whenever you add a new page or section you want searchable.
 const searchIndex = [

@@ -50,7 +50,7 @@ document.querySelectorAll('.btn-share').forEach(btn => {
         await navigator.share({ title: name, text: name, url });
         return;
       } catch (err) {
-        // user cancelled or share failed — fall back to the menu below
+        // user cancelled or share failed - fall back to the menu below
       }
     }
 

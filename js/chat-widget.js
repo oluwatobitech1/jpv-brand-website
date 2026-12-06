@@ -2,7 +2,7 @@
 // CHAT WIDGET
 // ==========================================================
 // A floating, WhatsApp-style contact widget. There's no live
-// chat behind this — it composes an email to contact@jpvbrand.com
+// chat behind this - it composes an email to contact@jpvbrand.com
 // and opens the visitor's own email app. The panel is honest
 // about that (see the note under the input).
 

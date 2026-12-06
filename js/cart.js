@@ -1,7 +1,7 @@
 // ==========================================================
 // MARKET CART
 // ==========================================================
-// A simple bulk-order "quote list" cart. No prices, no payment —
+// A simple bulk-order "quote list" cart. No prices, no payment -
 // this is a B2B catalog where pricing depends on quantity and
 // shipping destination. People pick quantities, add products to
 // a list, and "checkout" turns that list into an email to
@@ -26,7 +26,7 @@ function saveCart(cart) {
   try {
     localStorage.setItem(CART_KEY, JSON.stringify(cart));
   } catch (e) {
-    // storage unavailable — cart just won't persist this session
+    // storage unavailable - cart just won't persist this session
   }
 }
 

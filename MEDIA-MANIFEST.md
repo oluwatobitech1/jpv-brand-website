@@ -1,4 +1,4 @@
-# Media Manifest — what to upload and what to name it
+# Media Manifest - what to upload and what to name it
 
 This lists every image/video placeholder across the site, in the order it appears on each page. Save your file using the **exact filename** shown, drop it into the folder shown, and it's ready to swap in (see README for the swap-in HTML pattern).
 
@@ -10,7 +10,7 @@ This lists every image/video placeholder across the site, in the order it appear
 | Hero photo / video<br>e.g. machinery export or flagship build | `hero.jpg (or hero.mp4)` | `assets/images/` | image or video |
 | Team / office photo | `about-team.jpg` | `assets/images/` | image |
 | Aerial site / development photo | `about-aerial-site.jpg` | `assets/images/` | image |
-| "Bringing you pure luxury" — development video | `about-development.mp4` | `assets/videos/` | video |
+| "Bringing you pure luxury" - development video | `about-development.mp4` | `assets/videos/` | video |
 | JP Estate photo | `project-jp-estate.jpg` | `assets/images/` | image |
 | 6 Bedroom House photo | `project-6-bedroom.jpg` | `assets/images/` | image |
 | Palms Court photo | `project-palms-court.jpg` | `assets/images/` | image |

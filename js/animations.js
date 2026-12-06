@@ -178,21 +178,6 @@
   }
 
   // ----------------------------------------------------------
-  // 5. ARROW NUDGE on text links ("Read more →")
-  // ----------------------------------------------------------
-  $('.text-link').forEach(function (a) {
-    var t = a.lastChild;
-    if (t && t.nodeType === 3 && /\u2192\s*$/.test(t.textContent)) {
-      var txt = t.textContent.replace(/\s*\u2192\s*$/, '');
-      var span = document.createElement('span');
-      span.className = 'arrow';
-      span.textContent = '\u2192';
-      a.replaceChild(document.createTextNode(txt + ' '), t);
-      a.appendChild(span);
-    }
-  });
-
-  // ----------------------------------------------------------
   // 6. PARALLAX (banners + hero), progress bar, header state
   // ----------------------------------------------------------
   var bar = document.createElement('div');

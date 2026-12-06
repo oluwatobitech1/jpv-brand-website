@@ -1,7 +1,7 @@
 /* ==========================================================
    SITE-WIDE ANIMATION SYSTEM
    Scroll reveals, marquee, floating, hover polish, counters.
-   Everything here is additive — it never changes layout, size,
+   Everything here is additive - it never changes layout, size,
    or color, only motion/opacity, and everything is skipped
    entirely under prefers-reduced-motion (see bottom of file).
    ========================================================== */
@@ -88,10 +88,10 @@ body{
   padding: 0 1.4rem;
 }
 .marquee-track span::after{
-  content: "\2726";
+  content: "";
+  width: 5px; height: 5px; border-radius: 50%; background: currentColor;
   margin-left: 1.4rem;
   opacity: .5;
-  font-size: .7em;
 }
 @keyframes marquee-scroll{
   from{ transform: translateX(0); }
@@ -138,7 +138,7 @@ a{ transition: color .2s ease; }
 
 
 /* ==========================================================
-   V2 — extended motion system
+   V2 - extended motion system
    ========================================================== */
 
 /* ---------- reveal refinements ---------- */
