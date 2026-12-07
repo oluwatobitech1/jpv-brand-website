@@ -170,3 +170,9 @@ body.jplux{ background: var(--jplux-black); color: var(--jplux-grey); }
   box-sizing: border-box;
 }
 .jplux-lookbook-item figcaption{ text-align: center; }
+
+/* photos fill their frames edge to edge */
+.jplux-lookbook-item img.fit-contain,
+.jplux-offer-media .media-placeholder img.fit-contain{
+  object-fit: cover; object-position: center; padding: 0; background: none;
+}

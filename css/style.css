@@ -1796,3 +1796,44 @@ body:has(.catalog-section){ background: #fff; }
 /* footer logo: smaller */
 .site-footer .logo-mark{ width: 28px; height: 28px; }
 .site-footer .logo.small .logo-word{ font-size: .9rem; }
+
+/* ==========================================================
+   Photos fill their frames edge to edge (zoomed to fit).
+   Logos keep object-fit: contain so they are never cropped.
+   ========================================================== */
+.product-media,
+.product-media.fit-contain{ padding: 0 !important; }
+.product-media img,
+.product-media.fit-contain img,
+.product-media img.fit-contain,
+.products-grid > .product-card .product-media img{
+  width: 100%; height: 100%;
+  object-fit: cover; object-position: center;
+  padding: 0; border-radius: 0;
+}
+.cat-media img.contain{ object-fit: cover; padding: 0; }
+.gallery-item img.contain{ object-fit: cover; padding: 0; background: none; }
+
+/* brand logos */
+.brand-logo.dark{ background: #1a1a19; border-color: #1a1a19; }
+.brand-logo.dark img{ object-fit: cover; padding: 0; }
+.brand-logo.wide{ background: #fff; }
+.brand-logo.wide img, .brand-logo.auto img{ padding: 8px; }
+.brand-tile-logo{ display: block; margin: 0 auto 1rem; height: 56px; width: auto; max-width: 100%; object-fit: contain; }
+.brand-tile-logo.dark{ border-radius: 8px; }
+
+/* brochure page */
+.brochure-wrap{ max-width: 1000px; margin: 0 auto; }
+.brochure-actions{ display: flex; gap: .8rem; flex-wrap: wrap; justify-content: center; margin-bottom: 1.6rem; }
+.brochure-frame{ width: 100%; aspect-ratio: 16 / 9; border: 1px solid #e6e6e1; border-radius: var(--radius-lg); overflow: hidden; background: #f7f6f1; box-shadow: var(--shadow-card); }
+.brochure-frame iframe{ width: 100%; height: 100%; border: 0; display: block; }
+.brochure-mobile{ display: none; text-align: center; }
+.brochure-mobile img{ width: 100%; max-width: 420px; border-radius: var(--radius-lg); box-shadow: var(--shadow-card); }
+.brochure-mobile p{ color: #4a4a45; margin: 1rem 0 0; }
+@media (max-width: 720px){ .brochure-frame{ display: none; } .brochure-mobile{ display: block; } }
+.brochure-inside{ max-width: 760px; margin: 2.4rem auto 0; display: grid; gap: .6rem; padding: 0; list-style: none; }
+.brochure-inside li{ position: relative; padding-left: 1.3rem; color: #3f3f3a; }
+.brochure-inside li::before{ content: ""; position: absolute; left: 0; top: .6em; width: .5em; height: .5em; border-radius: 50%; background: var(--yellow-deep); }
+/* brand tiles: every logo sits in the same 56px row so headings line up */
+.brand-tile > img, .brand-tile > svg{ display: block; height: 56px; width: auto; max-width: 100%; margin: 0 auto 1rem; object-fit: contain; }
+.brand-logo.wide img{ padding: 4px; }

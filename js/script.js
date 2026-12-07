@@ -43,6 +43,7 @@ const searchIndex = [
   {"title": "JPLUX UK", "url": "jplux-uk.html", "meta": "JPLUX UK", "keywords": "jplux uk quality products residential commercial everyday distributor"},
   {"title": "Become a Distributor", "url": "contact.html?enquiry=distribution#message-form", "meta": "Contact", "keywords": "distributor distribution opportunities jplux"},
   {"title": "Request a Quote", "url": "contact.html?enquiry=wholesale#message-form", "meta": "Contact", "keywords": "quote wholesale request pricing bulk"},
+  {"title": "Brochure", "url": "brochure.html", "meta": "Download", "keywords": "brochure pdf download floor plans jp estate amenities certified"},
   {"title": "Partner With Us", "url": "contact.html#message-form", "meta": "Contact", "keywords": "contact enquiry partner whatsapp email form"},
   {"title": "Offices & Contact Details", "url": "contact.html#details", "meta": "Contact", "keywords": "address business bay dubai office hours phone email iris bay tower whatsapp lagos"},
   {"title": "Map & Location", "url": "contact.html#map", "meta": "Contact", "keywords": "map location directions dubai business bay"},
