@@ -1837,3 +1837,31 @@ body:has(.catalog-section){ background: #fff; }
 /* brand tiles: every logo sits in the same 56px row so headings line up */
 .brand-tile > img, .brand-tile > svg{ display: block; height: 56px; width: auto; max-width: 100%; margin: 0 auto 1rem; object-fit: contain; }
 .brand-logo.wide img{ padding: 4px; }
+
+/* JPLUX UK circular logo: same circle size as the JPV Brand logo */
+.brand-logo.circle img{ border-radius: 50%; object-fit: cover; padding: 14px; }
+.brand-tile-logo{ border-radius: 50%; }
+
+/* Brand boxes: identical size, identical inner spacing, logos centred */
+.brand-logo, .brand-logo.dark, .brand-logo.wide, .brand-logo.auto, .brand-logo.circle{
+  width: 130px; height: 130px; min-width: 130px; flex: 0 0 130px; border-radius: 18px;
+  background: #f7f6f1; border: 1px solid #ece9df; box-sizing: border-box;
+}
+.brand-logo img, .brand-logo.wide img, .brand-logo.auto img, .brand-logo.circle img{
+  width: 100%; height: 100%; padding: 12px; box-sizing: border-box; object-fit: contain; display: block;
+}
+.brand-logo.wide{ background: #fff; }
+
+/* Hero logo: white backing is exactly the size of the logo (no extra white margin around it) */
+.hero-float{ display: none; align-items: center; justify-content: center; }
+@media (min-width: 760px){ .hero-float{ display: flex; } }
+.hero-float img{
+  width: 74%; height: 74%; padding: 0; background: #fff; border-radius: 50%;
+  box-shadow: 0 0 0 1px rgba(205,166,88,.55), 0 24px 48px rgba(0,0,0,.45);
+}
+
+/* No decorative gold dashes under category headings or product names */
+.catalog-section .section-head h2::after,
+.product-card h4::after{ content: none; display: none; }
+.product-card h4{ margin-bottom: .5rem; }
+.product-card h4{ margin-bottom: 0; } .product-card h4 + p{ margin-top: .45rem; }
