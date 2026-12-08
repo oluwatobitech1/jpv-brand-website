@@ -201,3 +201,6 @@
 }
 .chat-whatsapp:hover{ background: #178a43; transform: translateY(-2px); box-shadow: 0 14px 30px rgba(11,11,12,.4); }
 @media (max-width: 560px){ .chat-whatsapp{ right: calc(1rem + 58px + .7rem); bottom: 1rem; } }
+
+/* make the floating WhatsApp button clickable (the widget wrapper ignores clicks) */
+.chat-whatsapp{ pointer-events: auto; cursor: pointer; }

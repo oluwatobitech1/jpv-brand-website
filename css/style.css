@@ -1865,3 +1865,16 @@ body:has(.catalog-section){ background: #fff; }
 .product-card h4::after{ content: none; display: none; }
 .product-card h4{ margin-bottom: .5rem; }
 .product-card h4{ margin-bottom: 0; } .product-card h4 + p{ margin-top: .45rem; }
+
+/* ---- logos shown whole, as uploaded (only the JPLUX UK logo stays a circle) ---- */
+.brand-tile-logo{ border-radius: 0; }
+.brand-tile-logo.circle{ border-radius: 50%; }
+.brand-tile .brand-tile-logo.natural, .brand-tile > img.brand-tile-logo.natural{ border-radius: 0; height: 56px; width: auto; max-width: 100%; object-fit: contain; }
+.brand-tile .brand-tile-logo.wide-logo, .brand-tile > img.brand-tile-logo.wide-logo{ height: auto; width: auto; max-width: 190px; max-height: 80px; }
+
+.brand-row{ grid-template-columns: 230px 1fr auto; }
+.brand-logo{ justify-self: center; }
+.brand-logo.wide{ width: 220px; min-width: 220px; flex: 0 0 220px; }
+.brand-logo.wide img{ padding: 6px; object-fit: contain; }
+.brand-logo.auto img{ object-fit: contain; border-radius: 0; }
+@media (max-width: 720px){ .brand-row{ grid-template-columns: 1fr; } }
