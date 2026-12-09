@@ -1414,14 +1414,14 @@ a:focus-visible, button:focus-visible, input:focus-visible{
 /* narrow or white-background shots are shown whole on a white tile */
 .product-media.fit-contain{ background: #fff; }
 .product-media.fit-contain img{ object-fit: contain; padding: 4%; box-sizing: border-box; }
-/* small JP mark in the corner of every photo */
+/* gold JP mark (JPLUX manufacturing arm) in the corner of every product photo */
 .product-media::after{
   content: "";
   position: absolute; right: .6rem; bottom: .6rem;
-  width: 28px; height: 28px;
+  width: 34px; height: 34px;
   border-radius: 50%;
-  background: #fff url("../assets/images/jpv-logo-mark.png") center / 80% no-repeat;
-  box-shadow: 0 1px 6px rgba(11,11,12,.22);
+  background: #1a1a1a url("../assets/images/jp-logo-gold.png") center / cover no-repeat;
+  box-shadow: 0 1px 6px rgba(11,11,12,.3);
   pointer-events: none;
 }
 .product-card h4{ margin: 1.1rem 1rem 0; font-size: var(--fs-h4); }
@@ -1878,3 +1878,8 @@ body:has(.catalog-section){ background: #fff; }
 .brand-logo.wide img{ padding: 6px; object-fit: contain; }
 .brand-logo.auto img{ object-fit: contain; border-radius: 0; }
 @media (max-width: 720px){ .brand-row{ grid-template-columns: 1fr; } }
+
+/* JPLUX UK: full gold JP mark in a rounded box, shown whole (no zoom/crop) */
+.brand-logo.gold-box{ background: #1a1a1a; border-color: #1a1a1a; }
+.brand-logo.gold-box img{ padding: 0; object-fit: contain; border-radius: 0; }
+.brand-tile .brand-tile-logo.gold-box, .brand-tile > img.brand-tile-logo.gold-box{ border-radius: 14px; width: 56px; height: 56px; object-fit: contain; }

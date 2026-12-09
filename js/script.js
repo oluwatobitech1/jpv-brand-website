@@ -17,7 +17,7 @@ document.addEventListener('touchstart', function () {}, { passive: true });
 // whenever you add a new page or section you want searchable.
 const searchIndex = [
   {"title": "Home", "url": "index.html", "meta": "Home", "keywords": "jpv brand manufacturing excellence global reach wholesale procurement property development"},
-  {"title": "Our Story", "url": "index.html#about", "meta": "About Us", "keywords": "about us our story established 2000 property development construction heritage"},
+  {"title": "Our Heritage", "url": "index.html#about", "meta": "About Us", "keywords": "about us our heritage our story established 2000 property development construction heritage"},
   {"title": "Our Business Divisions", "url": "index.html#divisions", "meta": "Home / Divisions", "keywords": "business divisions manufacturing wholesale distribution global procurement oem private labelling international trade logistics property"},
   {"title": "Explore Our Product Range", "url": "products.html", "meta": "Products", "keywords": "products wholesale supply distribution range catalogue quote"},
   {"title": "Manufacturing", "url": "manufacturing.html", "meta": "Manufacturing", "keywords": "manufacturing product development quality packaging production wholesalers distributors retailers"},
