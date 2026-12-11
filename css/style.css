@@ -1766,8 +1766,14 @@ body:has(.catalog-section){ background: #fff; }
 .btn-whatsapp:hover{ background: #178a43; border-color: #178a43; transform: translateY(-2px); }
 .btn-whatsapp svg{ width: 18px; height: 18px; fill: currentColor; }
 .contact-form select{
-  width: 100%; padding: .95rem 1rem; border: 1px solid #d8d6cc; border-radius: 10px; background: #fff;
+  width: 100%; padding: .95rem 3rem .95rem 1rem; border: 1px solid #d8d6cc; border-radius: 10px;
   font: inherit; color: var(--black);
+  -webkit-appearance: none; appearance: none;
+  background-color: #fff;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%231b1b1d' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 1.4rem center;   /* arrow sits well inside the box, not on the edge */
+  background-size: 12px 8px;
 }
 .contact-cta-row{ display: flex; gap: .8rem; flex-wrap: wrap; margin-top: 1.4rem; }
 .office-card h3{ margin-bottom: .2em; }
@@ -1883,3 +1889,35 @@ body:has(.catalog-section){ background: #fff; }
 .brand-logo.gold-box{ background: #1a1a1a; border-color: #1a1a1a; }
 .brand-logo.gold-box img{ padding: 0; object-fit: contain; border-radius: 0; }
 .brand-tile .brand-tile-logo.gold-box, .brand-tile > img.brand-tile-logo.gold-box{ border-radius: 14px; width: 56px; height: 56px; object-fit: contain; }
+
+/* ==========================================================
+   Contact page: Our Global Presence
+   ========================================================== */
+.presence-wrap{ max-width: var(--maxw); margin: 0 auto; background: #fff; border: 1px solid #e6e6e1; border-radius: var(--radius-lg); padding: 2.6rem clamp(1rem, 3vw, 2.2rem) 2.2rem; box-shadow: var(--shadow-card); }
+.presence-head{ text-align: center; margin-bottom: 2rem; }
+.presence-head h2::after{ content: ""; display: block; width: 64px; height: 2px; background: var(--yellow-deep); margin: .6rem auto 0; }
+.presence-head p{ color: #5b5b55; margin: .8rem 0 0; }
+.presence-grid{ display: grid; gap: 1.1rem; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+@media (max-width: 1000px){ .presence-grid{ grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px){ .presence-grid{ grid-template-columns: 1fr; } }
+.presence-card{ border: 1px solid #ece7d6; border-radius: 14px; padding: 1.2rem 1.2rem 1.3rem; background: #fff; }
+.presence-card .flag{ display: block; width: 46px; height: 23px; margin-bottom: 1rem; box-shadow: 0 0 0 1px rgba(0,0,0,.08); }
+.presence-card h3{ margin: 0; font-size: 1.25rem; }
+.presence-tag{ margin: .3rem 0 .8rem; padding-bottom: .8rem; border-bottom: 1px solid #d9cfae; font-size: .68rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--gold-text); }
+.presence-list{ list-style: none; margin: 0 0 .8rem; padding: 0 0 .8rem; border-bottom: 1px solid #ece7d6; display: grid; gap: .35rem; font-size: .88rem; color: #2b2b28; }
+.presence-addr{ font-size: .78rem; line-height: 1.55; color: #6a6a63; }
+.presence-addr strong{ display: block; margin-bottom: .2rem; font-size: .8rem; color: #1b1b1d; }
+.presence-addr.no-rule{ margin-top: 0; }
+.presence-enquiries{ margin-top: 1.8rem; padding-top: 1.6rem; border-top: 1px solid #ece7d6; text-align: center; }
+.presence-enquiries h3{ margin: 0 0 .3rem; font-size: 1.4rem; }
+.presence-enquiries p{ margin: 0; color: #5b5b55; font-size: .92rem; }
+.presence-contact{ display: flex; justify-content: center; align-items: center; gap: 1.1rem; margin-top: 1.1rem; flex-wrap: wrap; }
+.presence-mail{ display: inline-flex; align-items: center; gap: .6rem; font-weight: 600; color: #1b1b1d; }
+.presence-mail svg{ width: 26px; height: 26px; color: #4c8a4c; }
+.presence-sep{ width: 1px; height: 30px; background: #d9d6c8; }
+.presence-wa svg{ width: 32px; height: 32px; fill: #1ea952; display: block; }
+.presence-wa:hover svg{ fill: #178a43; }
+.presence-enquiries .presence-hours{ margin-top: 1rem; font-size: .8rem; color: #7a7a72; }
+.presence-map{ margin-top: 1.6rem; border: 1px solid #dfe3e8; border-radius: 12px; background: #f5f6f8; overflow: hidden; }
+.presence-map h3{ margin: 0; padding: 1rem 1rem .8rem; text-align: center; font-size: 1rem; }
+.presence-map iframe{ display: block; width: 100%; }
